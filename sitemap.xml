@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://restartlife.jp/service/kariire/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/service/cardloan/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/faq/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/company/</loc><lastmod>2026-09-28</lastmod></url>
-  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://restartlife.jp/column/omatome-jutaku-loan/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/kounyu-to-karikae/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/cardloan-hensai/</loc><lastmod>2026-09-27</lastmod></url>
@@ -85,4 +85,5 @@
   <url><loc>https://restartlife.jp/column/kuruma-kuriage-junban/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://restartlife.jp/column/chuko-jutaku-loan-chui/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://restartlife.jp/column/chuko-kojo-joken/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://restartlife.jp/column/reform-ittaigata/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://restartlife.jp/service/kariire/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/service/cardloan/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/faq/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/company/</loc><lastmod>2026-09-28</lastmod></url>
-  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://restartlife.jp/column/omatome-jutaku-loan/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/kounyu-to-karikae/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/cardloan-hensai/</loc><lastmod>2026-09-27</lastmod></url>
@@ -90,4 +90,5 @@
   <url><loc>https://restartlife.jp/column/kanrihi-shuzen-tsumitate/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://restartlife.jp/column/chuko-shohiyo-inspection/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://restartlife.jp/column/shinchiku-chuko-hikaku/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://restartlife.jp/column/jutaku-loan-soudan-saki/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

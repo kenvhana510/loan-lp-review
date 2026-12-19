@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://restartlife.jp/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://restartlife.jp/service/kariire/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/service/cardloan/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/faq/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://restartlife.jp/company/</loc><lastmod>2026-09-28</lastmod></url>
-  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://restartlife.jp/column/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://restartlife.jp/column/omatome-jutaku-loan/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/kounyu-to-karikae/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://restartlife.jp/column/cardloan-hensai/</loc><lastmod>2026-09-27</lastmod></url>
@@ -95,4 +95,5 @@
   <url><loc>https://restartlife.jp/column/teikei-loan-jibun/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://restartlife.jp/column/fp-muryo-soudan/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://restartlife.jp/column/kariire-ichiran-tsukurikata/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://restartlife.jp/column/soudan-madoguchi-kakunin/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>

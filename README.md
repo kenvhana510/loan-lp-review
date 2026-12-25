@@ -1,5 +1,5 @@
 # 予約公開キュー
 
-生成: 2026-10-25T23:16:10.124Z（scripts/build-queue.mjs）
+生成: 2026-12-25T05:28:32.519Z（scripts/build-queue.mjs）
 
 `days/<日付>/` を日付順に main へ重ねると、その日の配信物になる。手で編集しない。
